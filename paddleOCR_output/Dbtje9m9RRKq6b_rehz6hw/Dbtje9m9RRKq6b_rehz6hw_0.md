@@ -1,0 +1,50 @@
+## 产品资料
+
+LZJ026000902-TRIP0OFLIGHT-SHANG-9W-0.6M-840-1547006004400
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_211_568_466.jpg" alt="Image" width="40%" /></div>
+
+
+Housing:PC; Installation: suspended; Dimensions:600*61*65mm; Power:9W; Power factor:0.9 Efficacy:133Lm/w Colour temperature:4000K;Colour rendering:RA80; Total luminous flux of luminaire:120OLm; Beam angel:130°Service life:50,000h; Degree of protection:IP65; Degree of corrosion-resistance:WF2; Degree of impact-resistance:lK08 Class of protection: ll;
+
+## 光输出1(整合)
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_660_332_909.jpg" alt="Image" width="20%" /></div>
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 9瓦1200 lm 133Im/W 
+
+CCT CRI LOR ULOR 总功率
+
+4000K 80100%10%9瓦
+
+安装方式悬吊式
+
+形状和尺寸长：61毫米宽：600毫米高：65毫米可调性
+
+固定
+
+
+
+电子
+
+系统功率：9瓦
+
+防护
+
+IP: 66
+
+IK: 08
+

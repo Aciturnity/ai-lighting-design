@@ -1,0 +1,57 @@
+## 产品资料
+
+AMBIANE HP111RECESSED RGBWW 20°
+
+257
+
+ANOLIS 
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_212_522_465.jpg" alt="Image" width="36%" /></div>
+
+
+As the mid-size luminaire in the Ambiane series, the new Ambiane HP111 Recessed is designed for lower ceiling installations or to cover areas where the power of the Ambiane XP56 is not necessary. Using the same light source specification as all other Ambiane series members, the fixture is an ideal addon to lighting designs using a host of Ambiane luminaires.Giving designers and installers a choice of 20, 40, 60 or 80degree optical beam spreads, the Ambiane HP111 provides an endless array of positioning options across an entire installation. The incorporation of our L3 (Low Light Linearity) dimming system allows seamless fades to black even when mixed with traditional sources. With no UV or IR emissions which make it ideal for museums as well, the fixture is easily controlled via DMX or DALI and is RDM compatible.
+
+<div style="text-align: center;">光输出1 (整合)</div>
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_733_332_980.jpg" alt="Image" width="20%" /></div>
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 75瓦1705 lm 23 lm/W 
+
+CCT CRI LOR 总功率
+
+2700K 90100%75瓦
+
+安装方式
+
+天花板嵌入式形状和尺寸高：224毫米直径：160毫米可调性
+
+固定
+
+
+
+电子
+
+系统功率：75瓦
+
+可调光色
+
+器具类：0
+
+防护
+
+IP: 20
+

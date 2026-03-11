@@ -1,0 +1,58 @@
+## 产品资料
+
+DOL1065
+
+LED PANELS&DOWNLIGHTS 
+
+ACA LIGHTING 
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_211_615_465.jpg" alt="Image" width="44%" /></div>
+
+
+<div style="text-align: center;">LED SPOTS & DOWNLIGHTS Dimensions: ∅87mm x 62mm Technical Features - Aluminum body with PC Lens Cover - Efficient Led Chip 114lm/w -Operation life: 50,000 hours.- 40°beam angle - 230VAC Input Voltage </div>
+
+
+## 光输出1(整合)
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_660_332_908.jpg" alt="Image" width="20%" /></div>
+
+
+安装方式
+
+天花板嵌入式形状和尺寸高：87毫米直径：62毫米可调性
+
+固定
+
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 10瓦1143lm 114lm/W 
+
+电子
+
+系统功率：10瓦
+
+器具类：Ⅱ
+
+防护
+
+IP: 44
+
+IK: 07
+
+
+
+CCT CRI LOR 总功率
+
+6500K 80100%10瓦

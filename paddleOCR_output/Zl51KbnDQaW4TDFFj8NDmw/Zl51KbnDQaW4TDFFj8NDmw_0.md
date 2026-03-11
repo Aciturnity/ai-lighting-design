@@ -1,0 +1,49 @@
+## 产品资料
+
+LDP01035018LT-YUE-DIRECT-6060-35W-857-DIM 542010001300
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_212_522_465.jpg" alt="Image" width="36%" /></div>
+
+
+Housing:Aluminium; Mounting ring:white; Installation:recessed; Dimensions:596*596*50;Ceiling cutouts:580X580; Power:35W;Power factor:0.95 Efficacy :130Lm/w Colour temperature:570OK; Colour rendering:RA80; SDCM:<5 UGR:<19 Total luminous flux of luminaire:455OLm; Service life:50,000h; Degree of protection:IP20; Class of protection l;
+
+<div style="text-align: center;">光输出1(整合)</div>
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_660_332_910.jpg" alt="Image" width="20%" /></div>
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 35瓦4550 lm 130lm/W 
+
+CCT CRI LOR 总功率
+
+5700K 80100%35瓦
+
+安装方式
+
+天花板嵌入式形状和尺寸长：596毫米宽：596毫米高：50毫米可调性
+
+固定
+
+
+
+电子
+
+系统功率：35瓦
+
+防护
+
+IP: 20
+

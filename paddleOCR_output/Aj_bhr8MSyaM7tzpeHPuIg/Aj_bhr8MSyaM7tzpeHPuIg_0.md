@@ -1,0 +1,49 @@
+## 产品资料
+
+LTH0135019-HAO-SPOTLIGHT-125-CIRCLE-DIRECT-35W-BLACK-36°-940541003299900
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_212_521_463.jpg" alt="Image" width="36%" /></div>
+
+
+Housing:Corrosionresistant Cast Aluminium; Installation: Recessed; Dimensions:D138*H145mm; Ceiling cououts:Φ125mm; Power:35W; Power factor:0.9; Efficacy:77Lm/W;Colour temperature:4000K; Colour rendering:Ra>90; Beam angle:36°; Total luminous fluxof luminaire:2700Lm;Service life:30000h; Degree of protection:IP20;
+
+<div style="text-align: center;">光输出1(整合)</div>
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_659_332_907.jpg" alt="Image" width="20%" /></div>
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 35瓦2700 Im 77lm/W 
+
+CCT CRI LOR 总功率
+
+4000K 90100%35瓦
+
+安装方式
+
+天花板嵌入式形状和尺寸高：145毫米直径：138毫米可调性
+
+固定
+
+
+
+电子
+
+系统功率：35瓦
+
+防护
+
+IP: 20
+

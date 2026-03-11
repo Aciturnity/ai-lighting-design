@@ -1,0 +1,56 @@
+## 产品资料
+
+LTH012003LT-SHANG-100-CIRCLE-20W-MW-10-930541003169900
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_212_521_465.jpg" alt="Image" width="36%" /></div>
+
+
+Housing:Corrosionresistant Cast Aluminium; Installation: Recessed; Dimensions:∅110*138mm; Ceiling cououts:∅100mm; Power:20W; Power factor:0.9; Efficacy:64Lm/W; Colourtemperature:3000K; Colourrendering:Ra>90; Beam angle:10;Total luminous flux of luminaire:1280Lm;Service life:3000Oh; Degree of protection:IP20;
+
+## 光输出1 (整合)
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_660_332_910.jpg" alt="Image" width="20%" /></div>
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 20瓦1280 lm 64 lm/W 
+
+CCT CRI LOR 总功率
+
+3000K 90100%20瓦
+
+安装方式
+
+天花板嵌入式
+
+形状和尺寸
+
+高：138毫米
+
+直径：110毫米
+
+可调性
+
+可旋转和可倾协，可倾斜
+
+
+
+电子
+
+系统功率：20瓦
+
+防护
+
+IP: 20
+

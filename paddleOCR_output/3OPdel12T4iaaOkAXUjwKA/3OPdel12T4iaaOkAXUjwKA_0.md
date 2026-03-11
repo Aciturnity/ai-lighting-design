@@ -1,0 +1,59 @@
+## 产品资料
+
+LED-EII-24/2835-6W/60-840-TUBE-10M(0.5M）504001050000
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_212_522_465.jpg" alt="Image" width="36%" /></div>
+
+
+Housing: PVC; Mounting ring: Transparency; Installation: Plug & play; Dimensions: 500x10×4.7mm; Ceiling cutouts: /; Beam angle: 120;Lamp(s): LED; Power: 6W/M; Efficacy:100Lm/w; Total luminous flux of luminaire: 600lm/M; Power Factor: 0.90; Mains voltage: 220-240V/5060Hz; Colourtemperature: 400OK;Colour rendering: Ra80;UGR:/; IP/IK Grade:IP65; Classof protection;Control System:on/off Service life:25,000h at 70% luminous flux;
+
+<div style="text-align: center;">光输出1(整合)</div>
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_674_332_922.jpg" alt="Image" width="20%" /></div>
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 5.76瓦300 lm 52lm/W 
+
+CCT CRI LOR 总功率
+
+4000K 80100%5.76瓦
+
+安装方式
+
+吸顶式，灯轨/灯条安装
+
+形状和尺寸
+
+长：500毫米
+
+宽：10毫米
+
+高：4毫米
+
+可调性
+
+固定
+
+
+
+电子
+
+系统功率：5.76瓦
+
+防护
+
+IP: 65
+

@@ -1,0 +1,100 @@
+# 操作系统杂项
+.DS_Store
+Thumbs.db
+
+# IDE/编辑器
+.vscode/
+.idea/
+.claude/
+
+# 通用日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 环境变量（保留示例文件）
+backend/.env
+.env.*
+!.env.example
+
+# Node/前端（Vite/Vue/TS）
+node_modules/
+dist/
+.vite/
+.cache/
+coverage/
+.eslintcache
+.pnpm-store/
+*.tsbuildinfo
+
+# 前端自动生成的类型声明（如不需提交）
+frontend/auto-imports.d.ts
+frontend/components.d.ts
+
+# Python/后端
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.hypothesis/
+.tox/
+.cache/
+.ipynb_checkpoints/
+*.db
+*.sqlite3
+
+# 虚拟环境
+venv/
+.venv/
+env/
+env.bak/
+venv.bak/
+.conda/
+
+# 构建/临时产物
+build/
+tmp/
+.temp/
+*.pid
+*.iml
+
+# ============ 大文件/模型文件（不上传）============
+# AI模型文件
+bge-m3/
+clip-vit-base-patch32/
+
+# 数据文件
+light_products/
+灯具图片和配光曲线图/
+products_export/
+
+# 参考文献和数据
+参考文献/
+参考文献json版本/
+数据/
+规范标准md/
+design_results/
+
+# 其他大文件
+数据大屏素材/
+ai_note_generate-feat-视频上传/
+*.zip
+*.docx
+*.pdf
+*.h5
+*.bin
+*.pt
+*.onnx
+*.msgpack
+
+# 笔记库
+/笔记库/

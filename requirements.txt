@@ -1,0 +1,12 @@
+torch
+faiss-cpu
+numpy
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+unstructured
+markdown
+gradio
+huggingface_hub
+sentence-transformers

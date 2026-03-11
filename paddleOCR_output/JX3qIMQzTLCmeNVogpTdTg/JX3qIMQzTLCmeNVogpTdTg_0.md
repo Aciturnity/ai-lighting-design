@@ -1,0 +1,50 @@
+## 产品资料
+
+LTH011203-HENG-DIRECT-9W-24D-930541003201900
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_212_522_465.jpg" alt="Image" width="36%" /></div>
+
+
+Housing:Corrosionresistant Cast Aluminium; Installation: Recessed; Dimensions:Φ83.5*96mm; Ceiling cououts:Φ75mm; Power:9W; Power factor:0.5; Efficacy:86Lm/W; Colour temperature:3000K; Colour rendering:Ra≥90; Beam angle:24°; Total luminous flux of luminaire:777Lm;Service life:30000h;Degree of protection:IP20
+
+
+
+## 光输出1(整合)
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_659_332_910.jpg" alt="Image" width="20%" /></div>
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 9瓦777 lm 86 lm/W 
+
+CCT CRI LOR 总功率
+
+3000K 90100%9瓦
+
+安装方式
+
+天花板嵌入式形状和尺寸高：96毫米直径：83毫米可调性
+
+固定
+
+
+
+电子
+
+系统功率：9瓦
+
+防护
+
+IP: 20
+

@@ -1,0 +1,48 @@
+## 产品资料
+
+LTH010503-HENG-DIRECT-5W-24D-927541003204400
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_212_522_465.jpg" alt="Image" width="36%" /></div>
+
+
+Housing:Corrosionresistant Cast Aluminium; Installation: Recessed; Dimensions:65*68.5mm; Ceiling cououts:Φ55mm; Power:5W; Power factor:0.5; Efficacy:72Lm/W; Colourtemperature:270OK; Colour rendering:Ra≥90; Beam angle:24°;Total luminous flux of luminaire:362Lm;Service life:30000h; Degree of protection:IP20;
+
+## 光输出1(整合)
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_660_332_910.jpg" alt="Image" width="20%" /></div>
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 5瓦362 lm 72 lm/W 
+
+CCT CRI LOR 总功率
+
+2700K 90100%5瓦
+
+安装方式
+
+天花板嵌入式形状和尺寸高：68毫米直径：65毫米可调性
+
+固定
+
+
+
+电子
+
+系统功率：5瓦
+
+防护
+
+IP: 20
+

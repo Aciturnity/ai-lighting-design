@@ -1,0 +1,59 @@
+## 产品资料
+
+J2040W 
+
+LED FLOODLUMINAIRES 
+
+ACALIGHTING 
+
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_82_211_617_464.jpg" alt="Image" width="44%" /></div>
+
+
+<div style="text-align: center;">LED FLOOD LUMINAIRES Dimensions: 140mm x 120mm X 30mm Technical Features -Aluminum body with Plastic UV Resistant Lens Cover Efficient Led Chip 120 Im/w -Operation life: 50,000 hours.-90°beam angle - 230V AC Input Voltage - Ra 80</div>
+
+
+<div style="text-align: center;">光输出1 (整合)</div>
+
+
+<div style="text-align: center;"><img src="imgs/img_in_image_box_83_660_332_908.jpg" alt="Image" width="20%" /></div>
+
+
+安装方式壁装式
+
+形状和尺寸长：140毫米宽：120毫米高：30毫米可调性
+
+固定
+
+
+
+光源种类
+
+额定光源功率
+
+总光通量
+
+光效
+
+
+
+LED 20瓦2407lm 120lm/W 
+
+电子
+
+系统功率：20瓦
+
+器具类：|
+
+防护
+
+IP: 65
+
+IK: 08
+
+
+
+CCT CRI LOR 总功率
+
+4000K 80100%20瓦
